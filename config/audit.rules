@@ -1,0 +1,6 @@
+-D
+-w /etc/passwd -p wa -k identity
+-w /etc/sudoers -p wa -k identity
+-w /usr/bin/sudo -p x -k sudo_exec
+-a always,exit -S openat -F success=0 -k access_denied
+-a always,exit -F arch=b64 -S execve -k process_execution
