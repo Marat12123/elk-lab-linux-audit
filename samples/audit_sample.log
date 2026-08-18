@@ -1,0 +1,4 @@
+text
+type=SYSCALL msg=audit(1786956241.409:183052): arch=c000003e syscall=59 success=yes comm="sudo" exe="/usr/bin/sudo" key="sudo_exec"
+type=CWD msg=audit(1786956241.409:183052): cwd="/home/kali"
+type=PATH msg=audit(1786956241.409:183052): item=0 name="/usr/bin/sudo"
